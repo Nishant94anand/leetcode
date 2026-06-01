@@ -1,6 +1,6 @@
 # Contents
 
-## Leetcode - 23
+## Leetcode - 26
 
 | Question # | LeetCode Link | Level | Acceptance % | Solution Link | 
 |------------|---------------|-------|--------------|---------------|
@@ -14,13 +14,16 @@
 | 31         | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | 44.1% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q31_NextPermutation.java) |
 | 49         | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 71.7% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q49_GroupAnagrams.java) |
 | 121        | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Easy | 57.1% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q121_BestTimeToBuyAndSellStock.java) |
+| 125        | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | Easy | 53.4% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q125_ValidPalindrome.java) |
 | 138        | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/description/) | Medium | 61.6% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q138_CopyLinkedListWithRandomPointer.java) |
 | 143        | [Reorder List](https://leetcode.com/problems/reorder-list/description/) | Medium | 63.6% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q143_ReorderList.java) |
 | 146        | [LRU Cache](https://leetcode.com/problems/lru-cache/description/) | Medium | 46.2% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q146_LRUCache.java) |
 | 206        | [Reverse Singly Linked List](https://leetcode.com/problems/reverse-linked-list/description/) | Easy | 79.8% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q206_ReverseSinglyLinkedList.java) |
 | 217        | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/description/) | Easy | 63.4% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q217_ContainsDuplicate.java) |
 | 234        | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | 56.8% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q234_PalindromeLinkedList.java) |
+| 238        | [Product of Array Except Self](https://leetcode.com/problems/palindrome-linked-list/) | Medium | 68.9% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q238_ProductOfArrayExceptSelf.java) |
 | 242        | [Valid Anagram](https://leetcode.com/problems/valid-anagram/description/) | Easy | 63.5% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q242_ValidAnagram.java) |
+| 347        | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | Medium | 63.5% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q347_TopKFrequentElements.java) |
 | 430 (revisit once after learning DFS)        | [Flatten Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list) | Medium | 62.0% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q430_FlattenDoublyLinkedList.java) |
 | 460        | [LFU Cache]() | Hard | 47.8% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q460_LFUCache.java) |
 | 707        | [Design Linked List - Single Linked List]() | Medium | 29.5% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q707_DesignSinglyLinkedList.java) |
