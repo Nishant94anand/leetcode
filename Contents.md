@@ -1,6 +1,6 @@
 # Contents
 
-## Leetcode - 30
+## Leetcode - 32
 
 | Question # | LeetCode Link | Level | Acceptance % | Solution Link | 
 |------------|---------------|-------|--------------|---------------|
@@ -13,9 +13,11 @@
 | 20         | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 50.2% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q20_ValidParantheses.java) |
 | 21         | [Merge Two sorted lists](https://leetcode.com/problems/merge-two-sorted-lists/description/) | Easy | 67.4% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q21_MergeTwoSortedLists.java) |
 | 31         | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | 44.1% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q31_NextPermutation.java) |
+| 36         | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/description/) | Medium | 64.6% | [Solution - SudokuBoard](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q36_ValidSudoku.java)<br>[Solution - BitMask](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q36_ValidSudoku_BitMask.java)|
 | 49         | [Group Anagrams](https://leetcode.com/problems/group-anagrams/description/) | Medium | 71.7% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q49_GroupAnagrams.java) |
 | 121        | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/) | Easy | 57.1% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q121_BestTimeToBuyAndSellStock.java) |
 | 125        | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | Easy | 53.4% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q125_ValidPalindrome.java) |
+| 128        | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/description/) | Medium | 47.1% | [Solution - BiDir Map](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q128_LongestConsecutiveSequence.java)<br>[Solution - Set](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q128_LongestConsecutiveSequence_Set.java) |
 | 138        | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/description/) | Medium | 61.6% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q138_CopyLinkedListWithRandomPointer.java) |
 | 143        | [Reorder List](https://leetcode.com/problems/reorder-list/description/) | Medium | 63.6% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q143_ReorderList.java) |
 | 146        | [LRU Cache](https://leetcode.com/problems/lru-cache/description/) | Medium | 46.2% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q146_LRUCache.java) |
