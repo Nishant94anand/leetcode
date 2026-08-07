@@ -1,6 +1,6 @@
 # Contents
 
-## Leetcode - 32
+## Leetcode - 33
 
 | Question # | LeetCode Link | Level | Acceptance % | Solution Link | 
 |------------|---------------|-------|--------------|---------------|
@@ -9,6 +9,7 @@
 | 3          | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/description) | Medium | 37.8% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q3_LongestNonRepeatingSubstring.java) |
 | 4 (to take another approach) | (Median of 2 sorted arrays)() | Hard | 45% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q4_MedianOfTwoSortedArrays.java) |
 | 6          | [ZigZag Conversion](https://leetcode.com/problems/zigzag-conversion/description/) - Check| Medium | 52.6% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q6_ZigZagConversion.java) |
+| 15         | [3 Sum](https://leetcode.com/problems/3sum/description/) | Medium | 50.2% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q15_3Sum.java) |
 | 19         | [Remove Nth Node from Linked List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | 50.2% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q19_RemoveNthNodeFromLinkedList.java) |
 | 20         | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/description/) | Easy | 50.2% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q20_ValidParantheses.java) |
 | 21         | [Merge Two sorted lists](https://leetcode.com/problems/merge-two-sorted-lists/description/) | Easy | 67.4% | [Solution](https://github.com/Nishant94anand/leetcode/blob/main/LeetCodeQuestions/src/leetCodeQuestionsPackage/Q21_MergeTwoSortedLists.java) |

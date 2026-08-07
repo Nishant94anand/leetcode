@@ -22,8 +22,8 @@ import java.util.Map;
  * for each element {@code x} we check whether {@code target - x} is already seen (present in map).
  * If yes -> we found the pair; otherwise we store {@code x} with its index for future checks.
  *
- * <p><b>Time Complexity:</b> O(n) — one pass through the array.<br>
- * <b>Space Complexity:</b> O(n) — for the hash map storing seen values and their indices.
+ * <p><b>Time Complexity:</b> O(n) ï¿½ one pass through the array.<br>
+ * <b>Space Complexity:</b> O(n) ï¿½ for the hash map storing seen values and their indices.
  *
  * <p><b>Note:</b> LeetCode guarantees exactly one solution. If you want a defensive version
  * for general use, handle the "not found" case appropriately (e.g., return {@code null} or throw).
