@@ -185,3 +185,20 @@
 - This list covers 90% of what’s asked in FAANG + Top Product interviews.
 
 ---
+
+
+---
+
+## 📚 DSA Learning Lab — Additional Practice (Beyond Essential 100)
+
+This section is the **canonical assignment tracker** for extra practice recommended during the [DSA Learning Lab](https://github.com/Nishant94anand/dsa), beyond the existing Essential 100. The original 100-question list above stays unchanged.
+
+- Before assigning new homework, compare against this file's Essential 100 and additional-practice entries, plus [solved Contents](../Contents.md); avoid duplicate assignments.
+- If the recommended question already appears in the Essential 100, **use that existing entry** rather than repeating it below. A deliberate revision can be noted explicitly without falsely changing solved status.
+- For newly assigned extra questions, append a row with the actual verified problem link (or a clearly identified custom exercise), DSA chapter ID, reason/pattern, difficulty where known, and status **⏳ Assigned**.
+- Only change status to **✅ Solved** after the learner actually solves it and evidence is reviewed/verified. Link the real saved solution, if one exists. Use **🔁 Revisit** or **⏸ Deferred** when appropriate; never infer completion from a recommendation.
+- This is an optional reinforcement bank, **not** a chapter-completion quota. Keep the core live-session solutions and detailed learning notes in the [DSA repo](https://github.com/Nishant94anand/dsa). Homework solutions belong in this LeetCode repo when the learner authorizes saving them.
+
+| Assigned on | Chapter | Extra question / official link | Difficulty | Why / pattern | Status | Verified solution |
+|---|---|---|---|---|---|---|
+| — | — | *No additional questions assigned yet* | — | — | — | — |
