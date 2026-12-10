@@ -3,11 +3,11 @@ package leetCodeQuestionsPackage;
 public class Q643_MaximumAverageSubarrayI {
 
 	public static void main(String[] args) {
-		int[] nums = new int[] { 1, 12, -5, -6, 50, 3 };
-		int k = 4;
+//		int[] nums = new int[] { 1, 12, -5, -6, 50, 3 };
+//		int k = 4;
 
-		//		int[] nums = new int[]{5};
-		//		int k = 1;
+		int[] nums = new int[] { 5 };
+		int k = 1;
 
 		double maxAvg = findMaxAverage(nums, k);
 		System.out.println("Max Avg: " + maxAvg);
@@ -24,27 +24,21 @@ public class Q643_MaximumAverageSubarrayI {
 
 		// Guaranteed that 1 <= k <= n <= 10^5
 		int left = 0, right = left + k - 1;
+		right = 0;
 
-		int maxSum = populateSum(nums, left, right);
-		int sum = maxSum;
+		int maxSum = Integer.MIN_VALUE;
+		int sum = 0;
 
-		while (right < nums.length - 1) {
-			sum = sum - nums[left++] + nums[++right];
-			maxSum = Math.max(maxSum, sum);
+		while (right < nums.length) {
+			sum += nums[right];
+			if (right - left + 1 == k) {
+				maxSum = Math.max(maxSum, sum);
+				sum -= nums[left++];
+			}
+			right++;
 		}
 
 		return (double) maxSum / (double) k;
 
 	}
-
-	private static int populateSum(int[] nums, int left, int right) {
-		int sum = 0;
-
-		for (int i = left; i <= right; ++i) {
-			sum += nums[i];
-		}
-
-		return sum;
-	}
-
 }
