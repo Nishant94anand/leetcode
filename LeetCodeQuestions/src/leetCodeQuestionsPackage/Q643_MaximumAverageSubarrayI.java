@@ -23,8 +23,7 @@ public class Q643_MaximumAverageSubarrayI {
 		}
 
 		// Guaranteed that 1 <= k <= n <= 10^5
-		int left = 0, right = left + k - 1;
-		right = 0;
+		int left = 0, right = 0;
 
 		int maxSum = Integer.MIN_VALUE;
 		int sum = 0;
