@@ -4,6 +4,7 @@
 > Curated for strong **DSA fundamentals + interview readiness + product-oriented problem solving**  
 > **Note:** All problems are free (non-premium) as of Nov 2025.  
 > Format: Done ✅ / Not Done ⏳
+> **Repository synchronization (13 December 2026):** **34/100 checklist rows** have a corresponding indexed Java implementation; the roadmap repeats *Container With Most Water* in two sections. A ✅ here means implementation is present in the repository, **not** independent verification of LeetCode acceptance, correctness or interview mastery. Unimplemented items remain ⏳.
 
 ---
 
@@ -14,13 +15,13 @@
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | ✅ |
 | 2 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | ✅ |
 | 3 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | ✅ |
-| 4 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | ⏳ |
+| 4 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | ✅ |
 | 5 | [Maximum Subarray (Kadane’s Algo)](https://leetcode.com/problems/maximum-subarray/) | Medium | ⏳ |
 | 6 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | ⏳ |
-| 7 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | ⏳ |
-| 8 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | ⏳ |
-| 9 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | ⏳ |
-| 10 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ⏳ |
+| 7 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | ✅ |
+| 8 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | ✅ |
+| 9 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | ✅ |
+| 10 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ✅ |
 | 11 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | ⏳ |
 | 12 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | ⏳ |
 | 13 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | ⏳ |
@@ -51,11 +52,11 @@
 | # | Problem | Difficulty | Status |
 |---|----------|-------------|--------|
 | 26 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | ⏳ |
-| 27 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | ⏳ |
-| 28 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ⏳ |
+| 27 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | ✅ |
+| 28 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ✅ |
 | 29 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | ⏳ |
-| 30 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ⏳ |
-| 31 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | ⏳ |
+| 30 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | ✅ |
+| 31 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | ✅ |
 | 32 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | ⏳ |
 | 33 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | ⏳ |
 | 34 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | ⏳ |
@@ -84,10 +85,10 @@
 
 | # | Problem | Difficulty | Status |
 |---|----------|-------------|--------|
-| 46 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | ⏳ |
-| 47 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | ⏳ |
-| 48 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | ⏳ |
-| 49 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | ⏳ |
+| 46 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | ✅ |
+| 47 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | ✅ |
+| 48 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | ✅ |
+| 49 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | ✅ |
 | 50 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | ⏳ |
 | 51 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | ⏳ |
 | 52 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | ⏳ |
@@ -102,7 +103,7 @@
 | 54 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | ⏳ |
 | 55 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | ⏳ |
 | 56 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | ⏳ |
-| 57 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | ⏳ |
+| 57 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | ✅ |
 | 58 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | ⏳ |
 | 59 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | ⏳ |
 | 60 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | ⏳ |
@@ -116,13 +117,13 @@
 
 | # | Problem | Difficulty | Status |
 |---|----------|-------------|--------|
-| 64 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | ⏳ |
+| 64 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | ✅ |
 | 65 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | ⏳ |
-| 66 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | ⏳ |
-| 67 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | ⏳ |
+| 66 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | ✅ |
+| 67 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | ✅ |
 | 68 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | ⏳ |
-| 69 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | ⏳ |
-| 70 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | ⏳ |
+| 69 | [Time Based Key-Value Store](https://leetcode.com/problems/time-based-key-value-store/) | Medium | ✅ |
+| 70 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | ✅ |
 
 ---
 

@@ -47,6 +47,13 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Approach:
+ *   Reorder linked-list node references; the file documents multiple candidate approaches.
+ *
+ * Complexity:
+ *   Time/auxiliary space depend on the chosen implementation; refer to the method-level strategy below.
+ *
  */
 public class Q143_ReorderList {
 

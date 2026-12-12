@@ -138,6 +138,13 @@ package leetCodeQuestionsPackage;
  *
  * Author: Nishant Anand
  * Repository: Java Learning
+ 
+ * Overview:
+ *   Find minimum integer eating speed that finishes given banana piles within h hours.
+ *
+ * Complexity:
+ *   O(n log M) time and O(1) auxiliary space, where M is the largest pile.
+ *
  */
 public class Q875_KokoEatingBananas {
 

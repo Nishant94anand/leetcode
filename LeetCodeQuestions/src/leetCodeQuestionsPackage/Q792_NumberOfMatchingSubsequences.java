@@ -5,6 +5,24 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * LeetCode Q792 - Number of Matching Subsequences
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Count how many words appear as subsequences of a base string.
+ *
+ * Example:
+ *   s="abcde", words=["a","bb","acd","ace"] -> 3.
+ *
+ * Approach:
+ *   Preindex character occurrence positions in s, then advance through sorted positions for each word without rescanning s from its start.
+ *
+ * Complexity:
+ *   Building positions O(|s|); current per-word list scans can take O(|s|*total word length) worst case; O(|s|) index space plus per-word state.
+ *
+ */
+
 public class Q792_NumberOfMatchingSubsequences {
 
 	public static void main(String[] args) {

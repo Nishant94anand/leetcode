@@ -181,6 +181,13 @@ import java.util.Map;
  *
  * Author: Nishant Anand
  * Repository: DSA Learning
+ 
+ * Overview:
+ *   Store per-key values tagged by timestamp; return the latest value not newer than a query timestamp.
+ *
+ * Complexity:
+ *   Amortized O(1) append per set and O(log p) get for p entries of a key, with O(total entries) storage.
+ *
  */
 public class Q981_TimeBasedKeyValueStore_SelfImplemented {
 

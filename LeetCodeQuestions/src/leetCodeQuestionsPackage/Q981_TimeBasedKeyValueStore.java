@@ -7,6 +7,24 @@ import java.util.Map;
 import java.util.NavigableSet;
 import java.util.TreeMap;
 
+/**
+ * LeetCode Q981 - Time Based Key-Value Store (TreeMap)
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Store timestamped values per key and query the latest value at or before a given timestamp.
+ *
+ * Example:
+ *   set("love","high",10), set("love","low",20), get("love",15) -> "high".
+ *
+ * Approach:
+ *   Use HashMap<String,TreeMap<Integer,String>>; floorKey locates the latest eligible timestamp.
+ *
+ * Complexity:
+ *   O(log p) set/get for p timestamps per key; O(total entries) storage.
+ *
+ */
+
 public class Q981_TimeBasedKeyValueStore {
 
 	public static void main(String[] args) throws Exception {

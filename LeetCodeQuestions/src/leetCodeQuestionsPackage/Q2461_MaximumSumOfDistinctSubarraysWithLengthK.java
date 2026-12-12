@@ -152,6 +152,10 @@ import java.util.Set;
  *
  * Assumption:
  *   k is positive, as required by the problem constraints.
+ 
+ * Example:
+ *   nums=[-5,-2], k=2 -> -7 (extended negative-input case).
+ *
  */
 
 public class Q2461_MaximumSumOfDistinctSubarraysWithLengthK {

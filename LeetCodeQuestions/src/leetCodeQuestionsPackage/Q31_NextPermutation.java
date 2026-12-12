@@ -32,6 +32,10 @@ package leetCodeQuestionsPackage;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Overview:
+ *   Change an integer sequence to the next lexicographically greater permutation, or smallest if already maximal.
+ *
  */
 public class Q31_NextPermutation {
 

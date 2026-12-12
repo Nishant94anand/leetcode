@@ -48,6 +48,10 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Complexity:
+ *   O(n) time and O(1) auxiliary space for iterative reversal.
+ *
  */
 public class Q206_ReverseSinglyLinkedList {
 

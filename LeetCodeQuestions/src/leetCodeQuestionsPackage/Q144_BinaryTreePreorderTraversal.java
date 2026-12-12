@@ -6,6 +6,24 @@ import java.util.List;
 import binaryTreeUtilityPackage.BinaryTree;
 import binaryTreeUtilityPackage.TreeNode;
 
+/**
+ * LeetCode Q144 - Binary Tree Preorder Traversal
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Return preorder values from a binary tree: root, then left subtree, then right.
+ *
+ * Example:
+ *   Tree [1,null,2,3] -> [1,2,3].
+ *
+ * Approach:
+ *   Use recursive DFS; append the current node before visiting left and right children.
+ *
+ * Complexity:
+ *   O(n) traversal time, O(h) recursion stack, plus O(n) output; h is tree height.
+ *
+ */
+
 public class Q144_BinaryTreePreorderTraversal {
 
 	public static void main(String[] args) throws Exception {

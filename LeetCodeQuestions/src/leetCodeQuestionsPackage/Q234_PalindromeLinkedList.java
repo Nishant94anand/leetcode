@@ -14,6 +14,10 @@
  *
  * Time Complexity  : O(n)
  * Space Complexity : O(1)   (in-place reversal, no extra DS)
+ 
+ * Overview:
+ *   Check if a singly linked list reads the same forward and backward.
+ *
  */
 package leetCodeQuestionsPackage;
 

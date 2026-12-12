@@ -62,6 +62,13 @@ import java.util.Stack;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Example:
+ *   s="([])" -> true; s="([)]" -> false.
+ *
+ * Complexity:
+ *   O(n) time, O(n) worst-case stack space.
+ *
  */
 public class Q20_ValidParantheses {
 

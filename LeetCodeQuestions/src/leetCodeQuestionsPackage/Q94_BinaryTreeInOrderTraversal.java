@@ -81,6 +81,13 @@ import binaryTreeUtilityPackage.TreeNode;
  *
  * Author: Nishant Anand
  * Repository: Java Learning
+ 
+ * Overview:
+ *   Return node values using left, root, right traversal.
+ *
+ * Complexity:
+ *   O(n) time, O(h) recursion stack and O(n) output storage.
+ *
  */
 public class Q94_BinaryTreeInOrderTraversal {
 

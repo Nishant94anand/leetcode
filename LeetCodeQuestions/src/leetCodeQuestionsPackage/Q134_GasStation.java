@@ -1,5 +1,23 @@
 package leetCodeQuestionsPackage;
 
+/**
+ * LeetCode Q134 - Gas Station
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Find a starting station that can complete a circular route given gas and travel cost at each station.
+ *
+ * Example:
+ *   gas=[1,2,3,4,5], cost=[3,4,5,1,2] -> 3 (expected problem answer).
+ *
+ * Approach:
+ *   This implementation totals gas/cost, identifies a maximum local deficit, then scans backward to infer a start. Marked for revisit in existing code; not the conventional greedy proof.
+ *
+ * Complexity:
+ *   Initial scan O(n). Current backward loop has no demonstrated termination bound; do not treat it as a proven O(n) solution without review.
+ *
+ */
+
 public class Q134_GasStation {
 
 	// To be revisited. 

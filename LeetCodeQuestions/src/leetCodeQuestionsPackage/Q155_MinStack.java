@@ -91,6 +91,13 @@ import java.util.Stack;
  * Stack, Design, Auxiliary Stack, O(1) Data Structures
  *
  * Author: Nishant Anand Repository: DSA Learning
+ 
+ * Overview:
+ *   Implement push, pop, top and getMin with constant-time access to the current minimum.
+ *
+ * Complexity:
+ *   O(1) per operation, O(n) total stored stack elements.
+ *
  */
 public class Q155_MinStack {
 

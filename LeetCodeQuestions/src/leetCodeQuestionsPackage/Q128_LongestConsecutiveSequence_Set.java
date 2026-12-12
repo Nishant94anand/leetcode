@@ -106,6 +106,10 @@ import java.util.Set;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Complexity:
+ *   Expected O(n) time and O(n) auxiliary space under hash-set assumptions.
+ *
  */
 public class Q128_LongestConsecutiveSequence_Set {
 

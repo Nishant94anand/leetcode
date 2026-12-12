@@ -33,6 +33,13 @@ import java.util.stream.Collectors;
  *
  * ------------------------------------------------------------
  * Author: Nishant Anand
+ 
+ * Example:
+ *   Capacity=2; put(1,1), put(2,2), get(1), put(3,3) -> get(2)=-1.
+ *
+ * Approach:
+ *   Use key/frequency bookkeeping and ordered nodes to promote usage counts and remove the least frequent oldest entry.
+ *
  */
 
 public class Q460_LFUCache {

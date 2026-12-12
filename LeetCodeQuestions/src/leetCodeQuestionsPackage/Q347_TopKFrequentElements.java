@@ -50,6 +50,13 @@ import java.util.Map.Entry;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Example:
+ *   nums=[1,1,1,2,2,3], k=2 -> [1,2] in any order.
+ *
+ * Complexity:
+ *   Expected O(n) time; O(n) auxiliary space including frequency buckets.
+ *
  */
 public class Q347_TopKFrequentElements {
 

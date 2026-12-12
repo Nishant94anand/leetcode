@@ -1,5 +1,23 @@
 package leetCodeQuestionsPackage;
 
+/**
+ * LeetCode Q11 - Container With Most Water
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Find the maximum area between two vertical lines and the x-axis.
+ *
+ * Example:
+ *   heights=[1,8,6,2,5,4,8,3,7] -> 49.
+ *
+ * Approach:
+ *   Start with opposite-end pointers; area=min(height[left],height[right])*width. Discard shorter/equal walls that cannot beat the current width-height bound.
+ *
+ * Complexity:
+ *   O(n) time and O(1) auxiliary space.
+ *
+ */
+
 public class Q11_ContainerWithMostWater {
 
 	public static void main(String[] args) {

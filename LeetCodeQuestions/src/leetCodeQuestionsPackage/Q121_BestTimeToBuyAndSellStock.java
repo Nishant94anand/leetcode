@@ -22,6 +22,16 @@
  *
  * ⏱️ Time Complexity  : O(n)
  * 🧮 Space Complexity : O(1)
+ 
+ * Overview:
+ *   Choose a buy day and a strictly later sell day to maximize a single transaction's profit.
+ *
+ * Example:
+ *   prices=[7,1,5,3,6,4] -> 5.
+ *
+ * Approach:
+ *   Track minimum price seen so far, and improve profit by selling at the current day.
+ *
  */
 package leetCodeQuestionsPackage;
 

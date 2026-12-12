@@ -149,6 +149,13 @@ package leetCodeQuestionsPackage;
  *
  * Author: Nishant Anand
  * Repository: Leetcode
+ 
+ * Overview:
+ *   Return the index of target in a rotated increasing array, or -1 if absent.
+ *
+ * Complexity:
+ *   O(log n) time, O(1) auxiliary space under distinct-values constraints.
+ *
  */
 public class Q33_SearchInRotatedSortedArray {
 

@@ -35,6 +35,16 @@ package leetCodeQuestionsPackage;
  * Time Complexity: O(1)
  * <br>
  * Space Complexity: O(1)
+ 
+ * LeetCode Q836 - Rectangle Overlap
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Check whether two axis-aligned rectangles share positive-area overlap.
+ *
+ * Example:
+ *   rec1=[0,0,2,2], rec2=[1,1,3,3] -> true.
+ *
  */
 public class Q836_RectangleOverlap {
 

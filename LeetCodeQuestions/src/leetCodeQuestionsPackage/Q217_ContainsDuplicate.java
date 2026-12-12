@@ -18,6 +18,16 @@
  * 🧮 Space Complexity : O(n)
  *
  * This is the most efficient general-purpose solution.
+ 
+ * Overview:
+ *   Return true if any array value occurs at least twice.
+ *
+ * Example:
+ *   nums=[1,2,3,1] -> true.
+ *
+ * Approach:
+ *   Track previously encountered integers in a HashSet; return on the first repeat.
+ *
  */
 package leetCodeQuestionsPackage;
 

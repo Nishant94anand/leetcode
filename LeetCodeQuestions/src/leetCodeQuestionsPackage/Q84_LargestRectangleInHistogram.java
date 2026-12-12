@@ -188,6 +188,16 @@ import java.util.Deque;
  *
  * Author: Nishant Anand
  * Repository: DSA Learning
+ 
+ * Overview:
+ *   Find the largest rectangular area spanning adjacent histogram bars.
+ *
+ * Example:
+ *   heights=[2,1,5,6,2,3] -> 10.
+ *
+ * Complexity:
+ *   O(n) time and O(n) auxiliary stack space.
+ *
  */
 public class Q84_LargestRectangleInHistogram {
 

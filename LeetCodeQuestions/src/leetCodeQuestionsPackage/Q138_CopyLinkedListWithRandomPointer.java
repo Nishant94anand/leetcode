@@ -52,6 +52,13 @@ import java.util.Map.Entry;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Approach:
+ *   Interleave copied nodes with originals, set copied random pointers via original neighbors, then detach and restore original list.
+ *
+ * Complexity:
+ *   O(n) time and O(1) auxiliary space excluding the n newly allocated copied nodes.
+ *
  */
 public class Q138_CopyLinkedListWithRandomPointer {
 

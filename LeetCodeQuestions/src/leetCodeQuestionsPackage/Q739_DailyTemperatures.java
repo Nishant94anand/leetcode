@@ -140,6 +140,13 @@ import java.util.Stack;
  *
  * Author: Nishant Anand
  * Repository: DSA Learning
+ 
+ * Overview:
+ *   For each day return days until a future warmer temperature, or zero.
+ *
+ * Complexity:
+ *   O(n) time and O(n) auxiliary stack space.
+ *
  */
 public class Q739_DailyTemperatures {
 

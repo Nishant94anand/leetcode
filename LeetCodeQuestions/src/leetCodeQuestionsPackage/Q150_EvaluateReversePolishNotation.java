@@ -160,6 +160,16 @@ import java.util.Stack;
  * Stack, Expression Evaluation, Postfix Expressions, Reverse Polish Notation
  *
  * Author: Nishant Anand Repository: LeetCode
+ 
+ * Overview:
+ *   Evaluate tokens of a postfix arithmetic expression using integer operations.
+ *
+ * Example:
+ *   tokens=["2","1","+","3","*"] -> 9.
+ *
+ * Complexity:
+ *   O(n) time and O(n) stack space.
+ *
  */
 public class Q150_EvaluateReversePolishNotation {
 

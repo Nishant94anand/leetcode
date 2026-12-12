@@ -8,7 +8,7 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  * ----------------------------------------
  * Overview:
  * Given the head of a singly linked list, this algorithm inserts a new node
- * between every pair of adjacent nodes, where the new node’s value is the
+ * between every pair of adjacent nodes, where the new nodeâ€™s value is the
  * Greatest Common Divisor (GCD) of those two adjacent node values.
  *
  * Example:
@@ -25,7 +25,7 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  *
  * Complexity Analysis:
  * Time  : O(n * log(min(a, b))) ~= O(n)
- * Space : O(1) — in-place modification of the linked list
+ * Space : O(1) â€” in-place modification of the linked list
  *
  * Key Insights:
  * - Uses the Euclidean algorithm for efficient GCD computation.
@@ -40,6 +40,10 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Complexity:
+ *   O(n log M) time for n nodes and maximum magnitude M; O(1) auxiliary space excluding inserted nodes.
+ *
  */
 public class Q2807_GCDInSinglyLinkedList {
 

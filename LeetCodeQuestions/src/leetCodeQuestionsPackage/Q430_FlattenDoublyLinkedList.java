@@ -43,6 +43,13 @@ package leetCodeQuestionsPackage;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: DSA-Java-Playground
+ 
+ * Overview:
+ *   Flatten nested child lists into one doubly linked list in depth-first order.
+ *
+ * Approach:
+ *   Recursively flatten child chains and splice them between current node and its saved successor.
+ *
  */
 public class Q430_FlattenDoublyLinkedList {
 

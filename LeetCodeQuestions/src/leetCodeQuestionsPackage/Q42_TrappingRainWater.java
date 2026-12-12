@@ -148,6 +148,13 @@ package leetCodeQuestionsPackage;
  *
  * Author: Nishant Anand
  * Repository: Leetcode
+ 
+ * Overview:
+ *   Find total water retained between elevation bars after rain.
+ *
+ * Complexity:
+ *   O(n) time for linear strategies; auxiliary space follows the specific implementation.
+ *
  */
 public class Q42_TrappingRainWater {
 

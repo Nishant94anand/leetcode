@@ -159,6 +159,16 @@ import java.util.List;
  *
  * Author: Nishant Anand
  * Repository: DSA Learning
+ 
+ * Overview:
+ *   Find all distinct triplets of array values that add up to zero.
+ *
+ * Example:
+ *   nums=[-1,0,1,2,-1,-4] -> [[-1,-1,2],[-1,0,1]].
+ *
+ * Complexity:
+ *   O(n^2) scanning time; sorting costs O(n log n); output storage depends on result size.
+ *
  */
 public class Q15_3Sum {
 

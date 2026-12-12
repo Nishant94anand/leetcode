@@ -19,6 +19,13 @@
  * 🧮 Space Complexity: O(1)  (26-length array)
  *
  * This approach is optimal and avoids sorting.
+ 
+ * Overview:
+ *   Check if two strings have exactly the same character counts.
+ *
+ * Example:
+ *   s="anagram", t="nagaram" -> true.
+ *
  */
 package leetCodeQuestionsPackage;
 

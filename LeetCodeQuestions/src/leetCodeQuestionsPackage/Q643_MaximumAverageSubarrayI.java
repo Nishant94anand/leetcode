@@ -1,5 +1,23 @@
 package leetCodeQuestionsPackage;
 
+/**
+ * LeetCode Q643 - Maximum Average Subarray I
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Find the maximum average of any contiguous window of exactly k elements.
+ *
+ * Example:
+ *   nums=[1,12,-5,-6,50,3], k=4 -> 12.75.
+ *
+ * Approach:
+ *   Maintain a fixed-size running sum, updating the maximum at each length-k window, then divide by k.
+ *
+ * Complexity:
+ *   O(n) time and O(1) auxiliary space; the code uses int sums under official numeric constraints.
+ *
+ */
+
 public class Q643_MaximumAverageSubarrayI {
 
 	public static void main(String[] args) {

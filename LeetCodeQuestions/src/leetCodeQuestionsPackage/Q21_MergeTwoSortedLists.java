@@ -51,6 +51,10 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Complexity:
+ *   O(m+n) time and O(1) auxiliary space when reusing nodes.
+ *
  */
 public class Q21_MergeTwoSortedLists {
 

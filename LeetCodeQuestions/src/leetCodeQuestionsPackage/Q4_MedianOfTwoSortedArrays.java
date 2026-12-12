@@ -2,6 +2,24 @@ package leetCodeQuestionsPackage;
 
 import java.util.Scanner;
 
+/**
+ * LeetCode Q4 - Median of Two Sorted Arrays (Merge Scan)
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Find the median of two already-sorted integer arrays.
+ *
+ * Example:
+ *   nums1=[1,2], nums2=[3,4] -> 2.5.
+ *
+ * Approach:
+ *   Walk the two arrays as if merging, remembering only the one or two middle values.
+ *
+ * Complexity:
+ *   O(m+n) time and O(1) auxiliary space.
+ *
+ */
+
 public class Q4_MedianOfTwoSortedArrays {
 
 	public static void main(String[] args) {

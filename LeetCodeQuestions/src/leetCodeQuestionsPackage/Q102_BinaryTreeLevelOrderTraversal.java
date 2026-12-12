@@ -143,6 +143,13 @@ import binaryTreeUtilityPackage.TreeNode;
  *
  * Author: Nishant Anand
  * Repository: Java Learning
+ 
+ * Overview:
+ *   Return tree node values grouped by depth from top to bottom.
+ *
+ * Complexity:
+ *   O(n) time; O(w) queue space plus O(n) output, where w is maximum width.
+ *
  */
 public class Q102_BinaryTreeLevelOrderTraversal {
 

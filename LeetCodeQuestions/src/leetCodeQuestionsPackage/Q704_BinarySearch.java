@@ -132,6 +132,16 @@ package leetCodeQuestionsPackage;
  *
  * Author: Nishant Anand
  * Repository: DSA Learning
+ 
+ * Overview:
+ *   Return target index in ascending sorted array, otherwise -1.
+ *
+ * Example:
+ *   nums=[-1,0,3,5,9,12], target=9 -> 4.
+ *
+ * Complexity:
+ *   O(log n) time and O(1) auxiliary space for iterative binary search.
+ *
  */
 public class Q704_BinarySearch {
 

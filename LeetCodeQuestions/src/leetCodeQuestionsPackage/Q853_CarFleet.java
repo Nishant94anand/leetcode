@@ -62,6 +62,13 @@ import java.util.Arrays;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Example:
+ *   target=12, positions=[10,8,0,5,3], speeds=[2,4,1,1,3] -> 3.
+ *
+ * Complexity:
+ *   O(n log n) time for sorting, O(n) auxiliary space.
+ *
  */
 public class Q853_CarFleet {
 

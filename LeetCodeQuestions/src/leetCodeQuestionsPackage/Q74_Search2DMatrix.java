@@ -170,6 +170,13 @@ package leetCodeQuestionsPackage;
  *
  * Author: Nishant Anand
  * Repository: DSA Learning
+ 
+ * Overview:
+ *   Search a matrix whose sorted rows have disjoint increasing ranges.
+ *
+ * Complexity:
+ *   O(log(m*n)) time and O(1) auxiliary space for binary-search implementation.
+ *
  */
 public class Q74_Search2DMatrix {
 

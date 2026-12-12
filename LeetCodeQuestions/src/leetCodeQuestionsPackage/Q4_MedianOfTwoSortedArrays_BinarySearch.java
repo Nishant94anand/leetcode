@@ -39,6 +39,19 @@ package leetCodeQuestionsPackage;
  * </p>
  *
  * @author Nishant
+ 
+ * LeetCode Q4 - Median of Two Sorted Arrays (Binary Search)
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Compute a median of two sorted arrays without merging them.
+ *
+ * Example:
+ *   nums1=[1,3], nums2=[2] -> 2.
+ *
+ * Approach:
+ *   Binary-search the smaller array for a valid partition, then read the boundary values.
+ *
  */
 public class Q4_MedianOfTwoSortedArrays_BinarySearch {
 

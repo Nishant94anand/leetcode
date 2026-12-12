@@ -33,6 +33,10 @@ import java.util.Map;
  * Space : O(N * K)
  *
  * ----------------------------------------
+ 
+ * Complexity:
+ *   Expected O(N*K) time for N words of length at most K; O(N) grouping references plus signatures, excluding input strings.
+ *
  */
 public class Q49_GroupAnagrams {
 

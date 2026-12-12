@@ -24,6 +24,13 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
  * Time Complexity: O(max(m, n)) Space Complexity: O(max(m, n))
  * 
  * @author Nishant Anand
+ 
+ * Overview:
+ *   Add two numbers stored as reverse-digit linked lists, returning digits in reverse order.
+ *
+ * Approach:
+ *   Walk input lists with a carry, emitting result digits until both lists and carry are exhausted.
+ *
  */
 public class Q2_AddTwoNumbers {
 

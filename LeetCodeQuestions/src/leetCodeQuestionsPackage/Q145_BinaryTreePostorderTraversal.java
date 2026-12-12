@@ -6,6 +6,24 @@ import java.util.List;
 import binaryTreeUtilityPackage.BinaryTree;
 import binaryTreeUtilityPackage.TreeNode;
 
+/**
+ * LeetCode Q145 - Binary Tree Postorder Traversal
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Return binary-tree values in left subtree, right subtree, root order.
+ *
+ * Example:
+ *   Tree [1,null,2,3] -> [3,2,1].
+ *
+ * Approach:
+ *   Use recursive DFS; append each node only after visiting both children.
+ *
+ * Complexity:
+ *   O(n) traversal time, O(h) recursion stack, plus O(n) output.
+ *
+ */
+
 public class Q145_BinaryTreePostorderTraversal {
 
 	public static void main(String[] args) throws Exception {

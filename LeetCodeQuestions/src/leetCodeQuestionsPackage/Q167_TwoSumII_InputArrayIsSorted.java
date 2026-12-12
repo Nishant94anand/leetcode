@@ -58,6 +58,13 @@ package leetCodeQuestionsPackage;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Example:
+ *   numbers=[2,7,11,15], target=9 -> [1,2].
+ *
+ * Complexity:
+ *   O(n) time and O(1) auxiliary space.
+ *
  */
 public class Q167_TwoSumII_InputArrayIsSorted {
 

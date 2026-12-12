@@ -29,6 +29,13 @@ import java.util.Map;
  * for general use, handle the "not found" case appropriately (e.g., return {@code null} or throw).
  *
  * @author Nishant Anand
+ 
+ * Overview:
+ *   Find two different indices whose elements add to a target.
+ *
+ * Approach:
+ *   Use a map of previously seen values/indices and check the complement while scanning.
+ *
  */
 public class Q1_TwoSum {
 

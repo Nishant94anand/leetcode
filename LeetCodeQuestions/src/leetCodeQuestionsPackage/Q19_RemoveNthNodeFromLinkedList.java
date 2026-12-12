@@ -31,7 +31,11 @@ import linkedListUtilityPackage.SinglyLinkedListNode;
 * ----------------------------------------
 * Author: Nishant Anand
 * Repository: LeetCode-Java-Playground
-*/
+
+ * Complexity:
+ *   O(n) traversal time and O(1) auxiliary space for the in-place implementation.
+ *
+ */
 public class Q19_RemoveNthNodeFromLinkedList {
 
 	public static void main(String[] args) {

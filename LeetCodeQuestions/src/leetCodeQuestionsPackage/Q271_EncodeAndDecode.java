@@ -70,6 +70,10 @@ import java.util.List;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Complexity:
+ *   O(total encoded characters) time and O(total encoded characters) output/storage.
+ *
  */
 public class Q271_EncodeAndDecode {
 

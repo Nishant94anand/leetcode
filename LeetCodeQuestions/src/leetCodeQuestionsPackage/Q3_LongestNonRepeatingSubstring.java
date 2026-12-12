@@ -47,6 +47,13 @@ import java.util.Set;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: DSA-Java-Playground
+ 
+ * Approach:
+ *   Sliding window with HashSet shrink or HashMap latest-index jumps; both variants are retained.
+ *
+ * Complexity:
+ *   Expected O(n) time and O(min(n,alphabet)) auxiliary space.
+ *
  */
 public class Q3_LongestNonRepeatingSubstring {
 

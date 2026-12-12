@@ -29,6 +29,13 @@ import java.util.stream.Collectors;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode-Java-Playground
+ 
+ * Example:
+ *   Capacity=2; put(1,1), put(2,2), get(1), put(3,3) -> get(2)=-1.
+ *
+ * Approach:
+ *   Combine a HashMap for key-to-node lookup with a doubly linked recency list; move accessed keys to the most-recent end.
+ *
  */
 public class Q146_LRUCache {
 

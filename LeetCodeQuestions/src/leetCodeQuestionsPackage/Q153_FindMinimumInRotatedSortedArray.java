@@ -1,5 +1,23 @@
 package leetCodeQuestionsPackage;
 
+/**
+ * LeetCode Q153 - Find Minimum in Rotated Sorted Array
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Find the minimum value in a rotated sorted array (distinct elements in the official problem).
+ *
+ * Example:
+ *   nums=[3,4,5,1,2] -> 1.
+ *
+ * Approach:
+ *   Use binary search and compare mid against a boundary to retain the half containing the pivot; two variants are present.
+ *
+ * Complexity:
+ *   O(log n) time, O(1) space for the distinct-element binary-search invariant.
+ *
+ */
+
 public class Q153_FindMinimumInRotatedSortedArray {
 
 	public static void main(String[] args) {

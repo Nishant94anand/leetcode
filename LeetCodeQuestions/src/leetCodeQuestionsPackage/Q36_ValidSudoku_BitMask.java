@@ -87,6 +87,10 @@ package leetCodeQuestionsPackage;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Complexity:
+ *   O(81) time, O(1) auxiliary space for a fixed 9x9 board.
+ *
  */
 public class Q36_ValidSudoku_BitMask {
 

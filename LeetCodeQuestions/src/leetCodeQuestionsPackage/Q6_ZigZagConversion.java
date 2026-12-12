@@ -2,6 +2,24 @@ package leetCodeQuestionsPackage;
 
 import java.util.Scanner;
 
+/**
+ * LeetCode Q6 - Zigzag Conversion
+ * ----------------------------------------
+ *
+ * Overview:
+ *   Write characters down and diagonally up across rows; read rows in sequence.
+ *
+ * Example:
+ *   s="PAYPALISHIRING", rows=3 -> "PAHNAPLSIIGYIR".
+ *
+ * Approach:
+ *   Append each character to a per-row StringBuilder while reversing vertical direction at the top/bottom.
+ *
+ * Complexity:
+ *   O(n+R) time and O(n+R) auxiliary space for n characters and R rows.
+ *
+ */
+
 public class Q6_ZigZagConversion {
 
 	public static void main(String[] args) {

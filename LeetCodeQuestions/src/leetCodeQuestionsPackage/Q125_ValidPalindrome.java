@@ -49,6 +49,13 @@ import java.util.Scanner;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Example:
+ *   s="A man, a plan, a canal: Panama" -> true.
+ *
+ * Complexity:
+ *   O(n) time and O(1) auxiliary space.
+ *
  */
 public class Q125_ValidPalindrome {
 

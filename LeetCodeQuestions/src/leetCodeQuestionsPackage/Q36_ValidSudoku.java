@@ -84,6 +84,10 @@ import java.util.Set;
  * ----------------------------------------
  * Author: Nishant Anand
  * Repository: LeetCode
+ 
+ * Complexity:
+ *   O(81) time; O(81) bounded auxiliary space for a fixed 9x9 board.
+ *
  */
 public class Q36_ValidSudoku {
 

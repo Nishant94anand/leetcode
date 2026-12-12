@@ -123,6 +123,10 @@ package leetCodeQuestionsPackage;
  * 
  * Array, Two Pointers, Binary Search, Divide and Conquer
  * 
+ 
+ * Overview:
+ *   Find the median of the logical merge of two sorted arrays.
+ *
  */
 public class Q4_MedianOfTwoSortedArrays_2 {
 

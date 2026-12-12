@@ -1,5 +1,23 @@
 package leetCodeQuestionsPackage;
 
+/**
+ * LeetCode Q238 - Product of Array Except Self
+ * ----------------------------------------
+ *
+ * Overview:
+ *   For each index, return the product of all other elements without division.
+ *
+ * Example:
+ *   nums=[1,2,3,4] -> [24,12,8,6].
+ *
+ * Approach:
+ *   Build prefix and suffix product arrays and multiply the two contributions for each position.
+ *
+ * Complexity:
+ *   O(n) time and O(n) extra space in this implementation (prefix, suffix and result arrays).
+ *
+ */
+
 public class Q238_ProductOfArrayExceptSelf {
 
 	public static void main(String[] args) {
