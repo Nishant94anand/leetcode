@@ -4,7 +4,7 @@
 > Curated for strong **DSA fundamentals + interview readiness + product-oriented problem solving**  
 > **Note:** All problems are free (non-premium) as of Nov 2025.  
 > Format: Done ✅ / Not Done ⏳
-> **Repository synchronization (13 December 2026):** **34/100 checklist rows** have a corresponding indexed Java implementation; the roadmap repeats *Container With Most Water* in two sections. A ✅ here means implementation is present in the repository, **not** independent verification of LeetCode acceptance, correctness or interview mastery. Unimplemented items remain ⏳.
+> **Repository synchronization (14 December 2026):** **34/100 checklist rows** have a corresponding indexed Java implementation; the roadmap repeats *Container With Most Water* in two sections. The repository has **59 distinct indexed question IDs / 65 Java files**; Q209 and Q904 are outside this Essential 100 checklist, so no checklist completion changed. A ✅ here means implementation is present in the repository, **not** independent verification of LeetCode acceptance, correctness or interview mastery. Q1172 remains an incomplete scaffold in the index; unimplemented checklist items remain ⏳.
 
 ---
 
